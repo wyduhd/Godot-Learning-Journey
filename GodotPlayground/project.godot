@@ -1,0 +1,26 @@
+; Engine configuration file.
+; Edit in Project Settings whenever possible.
+
+config_version=5
+
+[application]
+
+config/name="Godot Playground"
+run/main_scene="res://playground.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+PlaygroundNavigation="*res://navigation.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=600
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

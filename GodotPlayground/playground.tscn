@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dyjjiymoa1rgb"]
+
+[ext_resource type="Script" uid="uid://ccnklpcy7qj0q" path="res://playground.gd" id="1_menu"]
+[ext_resource type="Theme" uid="uid://cerjgdxs5ofbd" path="res://playground_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" uid="uid://b3lhcf83nmlqk" path="res://icon.svg" id="3_icon"]
+
+[node name="Playground" type="PanelContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_menu")
+
+[node name="Layout" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Header" type="HBoxContainer" parent="Layout"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Icon" type="TextureRect" parent="Layout/Header"]
+custom_minimum_size = Vector2(76, 76)
+layout_mode = 2
+texture = ExtResource("3_icon")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="Layout/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.929412, 0.960784, 1, 1)
+theme_override_font_sizes/font_size = 42
+text = "Godot Playground"
+
+[node name="Section" type="HBoxContainer" parent="Layout"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Heading" type="Label" parent="Layout/Section"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.466667, 0.713725, 1, 1)
+text = "练习目录"
+
+[node name="Line" type="HSeparator" parent="Layout/Section"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Scroll" type="ScrollContainer" parent="Layout"]
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+
+[node name="Entries" type="VBoxContainer" parent="Layout/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="Hint" type="Label" parent="Layout"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "↑ ↓  选择练习         Enter  运行         Esc  返回目录"

@@ -1,0 +1,11 @@
+# Godot 编辑器缓存、导入数据和本地导出凭据
+.godot/
+*.translation
+export_credentials.cfg
+
+# 本地构建产物
+/GodotPlayground/build/
+
+# 系统文件
+.DS_Store
+Thumbs.db
